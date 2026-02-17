@@ -1,0 +1,15 @@
+# Development scripts and test files
+dev-scripts/
+
+# Environment files
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
